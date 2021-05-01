@@ -14,7 +14,7 @@ Para Imprimir para um arquivo PDF Byte[]:
                 //Aqui está pegando o Layout Padrão
                 Impressao impressao = ImpressaoUtil.impressaoPadraoNFe(xml);
     
-                //Faz a impressão em pdf File passando o caminho do Arquivo
+                //Faz a impressão em pdf retornando o byte[]
                 byte[] bytes = ImpressaoService.impressaoPdfByte(impressao);
     
             } catch (Exception e) {
